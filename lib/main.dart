@@ -63,6 +63,17 @@ class _HomePageState extends State<HomePage> {
   ];
 
   int get _approved => _videos.where((v) => v.approved).length;
+  Future<void> _testBackend() async {
+  try {
+    final response = await http.get(
+      Uri.parse('https://cat-ai-manager.onrender.com'),
+    );
+
+    _notice('Backend: ${response.statusCode}');
+  } catch (e) {
+    _notice('Backend ချိတ်ဆက်မှု မအောင်မြင်ပါ');
+  }
+  }
 
   @override
   Widget build(BuildContext context) {
