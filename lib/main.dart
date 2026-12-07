@@ -20,7 +20,7 @@ class CatAiManagerApp extends StatelessWidget {
         ),
         scaffoldBackgroundColor: const Color(0xFF101018),
         useMaterial3: true,
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           color: const Color(0xFF1A1A27),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(20),
