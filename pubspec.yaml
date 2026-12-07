@@ -1,4 +1,3 @@
-
 name: cat_ai_manager
 description: Cat AI Manager Android App
 publish_to: 'none'
@@ -10,7 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-      http: ^1.2.2
+  http: ^1.2.2
 
 dev_dependencies:
   flutter_test:
